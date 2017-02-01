@@ -39,4 +39,4 @@ $ sudo make DESTDIR=/usr install
 $  mjpg_streamer -i "/usr/lib/input_uvc.so -d /dev/video0 -y -r 640x480 -f 10" -o "/usr/lib/output_http.so -p 8090 -w /var/www/mjpg_streamer"
 ```
 
-Now, a mjpg-streamer server is running, just run the webpage in source code folder with IP Address modified to view stream video with your camera.
+Now, a mjpg-streamer server is running, just run the webpage **CameraNode-stream.html** in source code folder with IP Address modified to view stream video with your camera.
